@@ -267,7 +267,7 @@ def make_scanned(path, rng_seed):
 def main(seed=SEED):
     vendors, pos, grns, order, truth = build_dataset(seed)
     for p in C.INVOICES.glob("*.pdf"):
-        p.unlink()
+        p.unlink(missing_ok=True)
     for case, t in zip(order, truth):
         path = C.INVOICES / t["file"]
         render_pdf(path, case["fields"], case["vendor"])
@@ -278,7 +278,7 @@ def main(seed=SEED):
     json.dump(grns, open(C.DATA / "grns.json", "w"), indent=2)
     json.dump(truth, open(C.GROUND_TRUTH, "w"), indent=2)
     if C.DB_PATH.exists():
-        C.DB_PATH.unlink()
+        C.DB_PATH.unlink(missing_ok=True)
     db.seed_masters(vendors, pos, grns)
     planted = sum(1 for t in truth if t["planted_issue"])
     print(f"Generated {len(vendors)} vendors, {len(pos)} POs, {len(grns)} GRNs, {len(truth)} invoices "

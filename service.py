@@ -14,9 +14,15 @@ import pipeline
 
 
 def ensure_data():
-    if not db.has_data() or not any(C.INVOICES.glob("*.pdf")):
-        import generate_data
-        generate_data.main()
+    has_pdfs = any(C.INVOICES.glob("*.pdf"))
+    if db.has_data() and has_pdfs:
+        return
+    files = [C.DATA / "vendors.json", C.DATA / "pos.json", C.DATA / "grns.json", C.GROUND_TRUTH]
+    if has_pdfs and all(f.exists() for f in files):      # committed data: just rebuild the database
+        db.seed_masters(json.load(open(files[0])), json.load(open(files[1])), json.load(open(files[2])))
+        return
+    import generate_data
+    generate_data.main()
 
 
 def _seen(exclude_file):
