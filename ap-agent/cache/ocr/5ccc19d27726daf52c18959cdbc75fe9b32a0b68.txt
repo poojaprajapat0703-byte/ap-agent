@@ -1,0 +1,17 @@
+INVOICE#C-2025-5930
+From:Mehta Grainsand Spices
+GSTN0:08PACCM4811Q1ZP
+H.No.013,Tiwari Ganj,Kishanganj
+InvoiceDate:17July2025
+CustomerPO:PO-25-0016
+To:SharmaDistributors
+BuyerGSTNo:08AAFCS4521K1Z8
+Item(HSN) QtyxRate=Amount
+ToorDal 30kg(HSN 0713) 65×3.504.27=2,27,777.55
+TeaLeaves5kg (HSN 0902) 85x1.563.09=1,32,862.65
+Sugar50kg (HSN1701) 65×2,266.32=1,47,310.80
+BasmatiRice25kg(HSN1006) 50x1,968.18=98.409.00
+Sub Total Rs.6,06,360.00
+CGST(2.5%) Rs.15,159.00
+SGST(2.5%) Rs.15,159.00
+Grand Total Rs.6,36,678.00

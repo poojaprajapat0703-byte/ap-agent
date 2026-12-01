@@ -1,0 +1,15 @@
+Tax Invoice (Original for Recipient)
+Tax InvoiceNo.:TI-30758 Dated:21-Sep-2025
+Supplier:Goyal Cleaning Solutions
+SupplierGSTIN:07RVUCG4752B1ZT
+H.No.226,Bhatt,Eluru
+AgainstPO:PO-25-0043
+Buyer:Sharma Distributors
+BuyerGSTIN:08AAFCS4521K1Z8
+SI Particulars HSN/SAC Rate Qty Amount
+1 HandWash 5L 3401 443.37 60 26,602.20
+2 Detergent Powder5kg 3402 520.77 65 33,850.05
+3 Tollet Cleaner5L 3402 350.64 95 33,310.80
+TaxableValue Rs.93,763.05
+IGST(18%) Rs.16,877.35
+Total Payable Rs.1,10,640.40

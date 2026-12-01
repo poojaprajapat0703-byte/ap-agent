@@ -1,0 +1,17 @@
+TAXINVOICE
+Jain Wholesale Traders
+86/379,Ahuja Road,Bhusawal
+GSTIN:08OSSCJ7873H1ZB
+InvoiceNo:INV/25-26/263 Date:24/07/2025
+PORef:PO-25-0012
+BillTo:
+Sharma Distributors
+Plot 14,Industrial Area,Jaipur,Rajasthan302013
+GSTIN:08AAFCS4521K1Z8
+# Description HSN Qty Rate Amount
+1 Sugar50kg 1701 45 2.320.97 1,04,443.65
+2 Basmati Rice 25kg 1006 70 2,112.95 1,47,906.50
+Subtotal 2,52,350.15
+CGST@2.5%: 6,308.75
+SGST@2.5%: 6,308.75
+Total: 2,64,967.65

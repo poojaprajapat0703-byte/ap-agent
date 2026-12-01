@@ -1,0 +1,240 @@
+{
+  "configs": [
+    {
+      "name": "Regex only",
+      "use_llm": false,
+      "use_learned": false,
+      "n": 60,
+      "field_accuracy": {
+        "invoice_no": 98.3,
+        "invoice_date": 100.0,
+        "vendor_name": 98.3,
+        "vendor_gstin": 98.3,
+        "po_number": 100.0,
+        "line_items": 81.7,
+        "subtotal": 100.0,
+        "tax_type": 100.0,
+        "gst_rate": 100.0,
+        "tax_amount": 100.0,
+        "total": 100.0
+      },
+      "overall_field_accuracy": 97.9,
+      "record_accuracy": 80.0,
+      "record_accuracy_digital": 100.0,
+      "record_accuracy_scanned": 20.0,
+      "pct_needing_llm": 0.0,
+      "llm_invoices": 0,
+      "llm_api_calls": 0,
+      "llm_cache_hits": 0,
+      "llm_errors": [],
+      "status_accuracy": 83.3,
+      "planted_total": 25,
+      "planted_flagged": 25,
+      "planted_correct_status": 23,
+      "flagged_only_because_extraction_failed": 3,
+      "clean_total": 35,
+      "false_flags": 8,
+      "false_flag_rate": 22.9,
+      "cost_usd": 0,
+      "paid_equiv_usd": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "missed": [],
+      "false_flag_list": [
+        {
+          "invoice": "INV-0011",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0013",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0017",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0018",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0021",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0027",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0033",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0035",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: vendor GSTIN fails format/checksum; sum of lines != subtotal | [Vendor] GSTIN 06PVACA3615W1Z0 not in master, but name is 100% similar to"
+        }
+      ],
+      "cost_per_invoice_usd": 0.0,
+      "paid_equiv_per_invoice_usd": 0.0
+    },
+    {
+      "name": "Regex + learned rules",
+      "use_llm": false,
+      "use_learned": true,
+      "n": 60,
+      "field_accuracy": {
+        "invoice_no": 98.3,
+        "invoice_date": 100.0,
+        "vendor_name": 98.3,
+        "vendor_gstin": 98.3,
+        "po_number": 100.0,
+        "line_items": 81.7,
+        "subtotal": 100.0,
+        "tax_type": 100.0,
+        "gst_rate": 100.0,
+        "tax_amount": 100.0,
+        "total": 100.0
+      },
+      "overall_field_accuracy": 97.9,
+      "record_accuracy": 80.0,
+      "record_accuracy_digital": 100.0,
+      "record_accuracy_scanned": 20.0,
+      "pct_needing_llm": 0.0,
+      "llm_invoices": 0,
+      "llm_api_calls": 0,
+      "llm_cache_hits": 0,
+      "llm_errors": [],
+      "status_accuracy": 83.3,
+      "planted_total": 25,
+      "planted_flagged": 25,
+      "planted_correct_status": 23,
+      "flagged_only_because_extraction_failed": 3,
+      "clean_total": 35,
+      "false_flags": 8,
+      "false_flag_rate": 22.9,
+      "cost_usd": 0,
+      "paid_equiv_usd": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "missed": [],
+      "false_flag_list": [
+        {
+          "invoice": "INV-0011",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0013",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0017",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0018",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0021",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0027",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0033",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0035",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: vendor GSTIN fails format/checksum; sum of lines != subtotal | [Vendor] GSTIN 06PVACA3615W1Z0 not in master, but name is 100% similar to"
+        }
+      ],
+      "cost_per_invoice_usd": 0.0,
+      "paid_equiv_per_invoice_usd": 0.0,
+      "regression_cases": 0,
+      "regression_passing": 0
+    }
+  ],
+  "headline": {
+    "name": "Regex + learned rules",
+    "use_llm": false,
+    "use_learned": true,
+    "n": 60,
+    "field_accuracy": {
+      "invoice_no": 98.3,
+      "invoice_date": 100.0,
+      "vendor_name": 98.3,
+      "vendor_gstin": 98.3,
+      "po_number": 100.0,
+      "line_items": 81.7,
+      "subtotal": 100.0,
+      "tax_type": 100.0,
+      "gst_rate": 100.0,
+      "tax_amount": 100.0,
+      "total": 100.0
+    },
+    "overall_field_accuracy": 97.9,
+    "record_accuracy": 80.0,
+    "record_accuracy_digital": 100.0,
+    "record_accuracy_scanned": 20.0,
+    "pct_needing_llm": 0.0,
+    "llm_invoices": 0,
+    "llm_api_calls": 0,
+    "llm_cache_hits": 0,
+    "llm_errors": [],
+    "status_accuracy": 83.3,
+    "planted_total": 25,
+    "planted_flagged": 25,
+    "planted_correct_status": 23,
+    "flagged_only_because_extraction_failed": 3,
+    "clean_total": 35,
+    "false_flags": 8,
+    "false_flag_rate": 22.9,
+    "cost_usd": 0,
+    "paid_equiv_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "missed": [],
+    "false_flag_list": [
+      {
+        "invoice": "INV-0011",
+        "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+      },
+      {
+        "invoice": "INV-0013",
+        "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+      },
+      {
+        "invoice": "INV-0017",
+        "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+      },
+      {
+        "invoice": "INV-0018",
+        "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+      },
+      {
+        "invoice": "INV-0021",
+        "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+      },
+      {
+        "invoice": "INV-0027",
+        "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+      },
+      {
+        "invoice": "INV-0033",
+        "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+      },
+      {
+        "invoice": "INV-0035",
+        "why": "Needs review: [Extraction] Could not fully validate extraction: vendor GSTIN fails format/checksum; sum of lines != subtotal | [Vendor] GSTIN 06PVACA3615W1Z0 not in master, but name is 100% similar to"
+      }
+    ],
+    "cost_per_invoice_usd": 0.0,
+    "paid_equiv_per_invoice_usd": 0.0,
+    "regression_cases": 0,
+    "regression_passing": 0
+  },
+  "llm_available": false
+}

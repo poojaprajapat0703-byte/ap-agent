@@ -1,0 +1,15 @@
+Tax Invoice(Original for Recipient)
+TaxInvoiceNo.:TI-53573 Dated:06-Aug-2025
+Supplier:Goyal Cleaning Solutions
+SupplierGSTIN:07RVUCG4752B1ZT
+H.No.226,Bhatt,Eluru
+AgainstPO:PO-25-0045
+Buyer:Sharma Distributors
+BuyerGSTIN:08AAFCS4521K1Z8
+SI Particulars HSN/SAC Rate Qty Amount
+1 Floor Cleaner5L 3402 430.69 65 27,994.85
+2 Toilet Cleaner5L 3402 428.59 110 47,144.90
+3 DetergentPowder5kg 3402 619.01 95 58,805.95
+TaxableValue Rs.1,33,945.70
+IGST(18%) Rs.24,110.23
+Total Payable Rs.1,58,055.93

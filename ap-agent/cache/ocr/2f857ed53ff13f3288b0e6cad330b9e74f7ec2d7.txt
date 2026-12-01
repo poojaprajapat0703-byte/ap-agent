@@ -1,0 +1,15 @@
+INVOICE#C-2025-5820
+From:Mehta Grains and Spices
+GSTN0:08PACCM4811Q1ZP
+H.No.013,Twari Ganj,Kishanganj
+Invoice Date:15August 2025
+CustomerPO:PO-25-0032
+To:Sharma Distributors
+BuyerGSTNo:08AAFCS4521K1Z8
+ltem(HSN) QtyxRate=Amount
+Sugar50kg (HSN 1701) 105×2.327.45=244.382.25
+Tea Leaves 5kg(HSN 0902) 95x1,722.95=1,63,680.25
+SubTotal Rs.4,08,062.50
+CGST(2.5%) Rs.10,201.56
+SGST(2.5%) Rs.10,201.56
+Grand Total Rs.4,28,465.62

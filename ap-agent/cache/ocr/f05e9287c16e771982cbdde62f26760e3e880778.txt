@@ -1,0 +1,15 @@
+INVOICE#C-2025-1653
+From:Mehta Grainsand Spices
+GSTNo:08PACCM4811Q1ZP
+H.No.013,Twari Ganj,Kishanganj
+Invoice Date:21April 2025
+CustomerPO:PO-25-0010
+To:Sharma Distributors
+BuyerGSTNo:08AAFCS4521K1Z8
+tem(HSN) QtyxRate=Amount
+SunflowerOil 15L(HSN 1512) 75×2,133.00=1,59,975.00
+BasmatiRice25kg(HSN1006) 40×1,971.91=78.876.40
+Sub Total Rs.2,38,851.40
+CGST(2.5%) Rs.5,971.28
+SGST(2.5%) Rs.5,971.28
+Grand Total Rs.2,50,793.96

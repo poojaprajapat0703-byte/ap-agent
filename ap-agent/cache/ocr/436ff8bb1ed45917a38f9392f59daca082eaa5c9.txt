@@ -1,0 +1,16 @@
+Tax Invoice (Original for Recipient)
+TaxInvoiceNo.:TI-46265 Dated:13-Jun-2025
+Supplier:Gutpa Agro FoodsPvt td
+SupplierGSTIN:08AHFCG2679V1Z5
+H.No.433,Chaudry Street,Gudivada
+Against PO:PO-25-0008
+Buyer:Sharma Distributors
+BuyerGSTIN:08AAFCS4521K1Z8
+SI Particulars HSN/SAC Rate Qty Amount
+1 TeaLeaves5kg 0902 1,506.58 105 1.58,190.90
+2 Basmati Rice25kg 1006 1,852.98 60 1,11,178.80
+3 Sugar50kg 1701 2,364.26 75 1,77,319.50
+TaxableValue Rs.4,46,689.20
+CGST(2.5%) Rs.11,167.23
+SGST(2.5%) Rs.11,167.23
+Total Payable Rs.4,69,023.66

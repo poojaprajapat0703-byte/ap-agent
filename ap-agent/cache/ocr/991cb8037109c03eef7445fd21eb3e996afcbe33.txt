@@ -1,0 +1,15 @@
+INVOICE#C-2025-4130
+From:Singhal MobileAccessories
+GSTNo:24VQWCS4150W1ZQ
+H.No.53,Bora Road,Deoghar
+InvoiceDate:18June2025
+CustomerPO:PO-25-0031
+To:Sharma Distributors
+BuyerGSTNo:08AAFCS4521K1Z8
+Item (HSN) QtyxRate=Amount
+USB-CCable 1m (HSN 8544) 75x161.80=12,135.00
+Wireless Mouse (HSN 8471) 70×397.88=27,851.60
+Phone Charger20W(HSN 8504) 115×355.18=40.845.70
+SubTotal Rs.80,832.30
+IGST(18%) Rs.14,549.81
+Grand Total Rs.95,382.11

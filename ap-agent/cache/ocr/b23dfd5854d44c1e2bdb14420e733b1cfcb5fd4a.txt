@@ -1,0 +1,19 @@
+TAXINVOICE
+Maheshwari Home Care Products
+96/965,DeviGanj.Mysore
+GSTIN:08NGMCM5422U1ZW
+InvoiceNo:INV/25-26/217 Date:19/05/2025
+PORef:PO-25-0025
+BillTo:
+Sharma Distributors
+Plot 14,IndustrialArea,Jaipur,Rajasthan302013
+GSTIN:08AAFCS4521K1Z8
+Description HSN Qty Rate Amount
+1 DetergentPowder5kg 3402 120 429.26 51,511.20
+2 Floor Cleaner5L 3402 20 470.93 9,418.60
+ToiletCleaner5L 3402 50 472.67 23,633.50
+4 HandWash5L 3401 115 375.90 43,228.50
+Subtotal 1,27,791.80
+CGST@9%: 11,501.26
+SGST@9%: 11,501.26
+Total: 1,50,794.32

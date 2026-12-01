@@ -1,0 +1,152 @@
+[
+  {
+    "vendor_id": "V001",
+    "name": "Gupta Agro Foods Pvt Ltd",
+    "gstin": "08AHFCG2679V1Z5",
+    "state_code": "08",
+    "state": "Rajasthan",
+    "address": "H.No. 433, Chaudry Street, Gudivada",
+    "category": "Grocery",
+    "gst_rate": 5
+  },
+  {
+    "vendor_id": "V002",
+    "name": "Mehta Grains and Spices",
+    "gstin": "08PACCM4811Q1ZP",
+    "state_code": "08",
+    "state": "Rajasthan",
+    "address": "H.No. 013, Tiwari Ganj, Kishanganj",
+    "category": "Grocery",
+    "gst_rate": 5
+  },
+  {
+    "vendor_id": "V003",
+    "name": "Jain Wholesale Traders",
+    "gstin": "08OSSCJ7873H1ZB",
+    "state_code": "08",
+    "state": "Rajasthan",
+    "address": "86/379, Ahuja Road, Bhusawal",
+    "category": "Grocery",
+    "gst_rate": 5
+  },
+  {
+    "vendor_id": "V004",
+    "name": "Agarwal Edible Oil Mills",
+    "gstin": "06PVACA3615W1ZO",
+    "state_code": "06",
+    "state": "Haryana",
+    "address": "H.No. 23, Chaudry Path, Nadiad",
+    "category": "Grocery",
+    "gst_rate": 5
+  },
+  {
+    "vendor_id": "V005",
+    "name": "Bansal Electronics Pvt Ltd",
+    "gstin": "09IEYCB6514D1ZY",
+    "state_code": "09",
+    "state": "Uttar Pradesh",
+    "address": "H.No. 59, Bassi Road, Jorhat",
+    "category": "Electronics",
+    "gst_rate": 18
+  },
+  {
+    "vendor_id": "V006",
+    "name": "Kapoor Digital Supplies",
+    "gstin": "08JJICK5333Z1ZN",
+    "state_code": "08",
+    "state": "Rajasthan",
+    "address": "18, Pathak Road, Coimbatore",
+    "category": "Electronics",
+    "gst_rate": 18
+  },
+  {
+    "vendor_id": "V007",
+    "name": "Verma Power Systems Ltd",
+    "gstin": "08SNZCV7201C1ZU",
+    "state_code": "08",
+    "state": "Rajasthan",
+    "address": "34/131, Mall Marg, Bharatpur",
+    "category": "Electronics",
+    "gst_rate": 18
+  },
+  {
+    "vendor_id": "V008",
+    "name": "Singhal Mobile Accessories",
+    "gstin": "24VQWCS4150W1ZQ",
+    "state_code": "24",
+    "state": "Gujarat",
+    "address": "H.No. 53, Bora Road, Deoghar",
+    "category": "Electronics",
+    "gst_rate": 18
+  },
+  {
+    "vendor_id": "V009",
+    "name": "Khandelwal Stationers Pvt Ltd",
+    "gstin": "08BFHCK2307H1ZE",
+    "state_code": "08",
+    "state": "Rajasthan",
+    "address": "764, Kanda Circle, Pimpri-Chinchwad",
+    "category": "Stationery",
+    "gst_rate": 12
+  },
+  {
+    "vendor_id": "V010",
+    "name": "Oswal Paper Mart",
+    "gstin": "08JLVCO3664L1ZO",
+    "state_code": "08",
+    "state": "Rajasthan",
+    "address": "H.No. 564, Kakar Zila, Rajpur Sonarpur",
+    "category": "Stationery",
+    "gst_rate": 12
+  },
+  {
+    "vendor_id": "V011",
+    "name": "Rathi Office Supplies",
+    "gstin": "27FGYCR2169T1ZJ",
+    "state_code": "27",
+    "state": "Maharashtra",
+    "address": "72, Dewan Road, Kishanganj",
+    "category": "Stationery",
+    "gst_rate": 12
+  },
+  {
+    "vendor_id": "V012",
+    "name": "Maheshwari Home Care Products",
+    "gstin": "08NGMCM5422U1ZW",
+    "state_code": "08",
+    "state": "Rajasthan",
+    "address": "96/965, Devi Ganj, Mysore",
+    "category": "Household",
+    "gst_rate": 18
+  },
+  {
+    "vendor_id": "V013",
+    "name": "Goyal Cleaning Solutions",
+    "gstin": "07RVUCG4752B1ZT",
+    "state_code": "07",
+    "state": "Delhi",
+    "address": "H.No. 226, Bhatt, Eluru",
+    "category": "Household",
+    "gst_rate": 18
+  },
+  {
+    "vendor_id": "V014",
+    "name": "Saraf Household Mart",
+    "gstin": "27KBXCS6155G1ZD",
+    "state_code": "27",
+    "state": "Maharashtra",
+    "address": "48/01, Loke Circle, Gorakhpur",
+    "category": "Household",
+    "gst_rate": 18
+  },
+  {
+    "vendor_id": "V015",
+    "name": "Tiwari Hygiene Products",
+    "gstin": "06KXLCT5339E1ZN",
+    "state_code": "06",
+    "state": "Haryana",
+    "address": "27, Lall Nagar, Guna",
+    "category": "Household",
+    "gst_rate": 18
+  }
+]
