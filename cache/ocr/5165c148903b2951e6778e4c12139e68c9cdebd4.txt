@@ -1,0 +1,17 @@
+TAXINVOICE
+Tiwari Hygiene Products
+27,LallNagar,Guna
+GSTIN:06KXLCT5339E1ZN
+InvoiceNo:INV/25-26/985 Date:16/10/2025
+PO Ref:PO-25-0011
+Bill To:
+Shama Distributors
+Plot14,Industrialrea,Jaipur,Rajasthan302013
+GSTIN:08AAFCS4521K1Z8
+# Description HSN Qty Rate Amount
+1 DishwashLiquid5L 3402 35 443.66 15,528.10
+2 Toilet Cleaner5L 3402 105 480.30 50,431.50
+3 Floor Cleaner5L 3402 85 475.29 40,399.65
+Subtotal 1,06,359.25
+IGST@18%: 19,144.67
+Total: 1,25,503.92

@@ -1,0 +1,18 @@
+TAXINVOICE
+KapoorDigital Supplies
+18.Pathak Road,Coimbatore
+GSTIN:08JJICK5333Z1ZN
+InvoiceNo:INV/25-26/541 Date:25/08/2025
+PO Ref:PO-25-0015
+BillTo
+Shama Distributors
+Plot 14,Industial Area,Jaipur,Rajasthan302013
+GSTIN:08AAFCS4521K1Z8
+# Description HSN Qty Rate Amount
+1 ExtensionBoard4Socket 8536 110 31231 34,354.10
+2 PhoneCharger20W 8504 25 356.32 8,908.00
+3 USB-CCable1m 8544 20 136.79 2735.80
+Subtotal 45.997.90
+CGST@9%: 4.139.81
+SGST@9%: 4,139.81
+Total: 54,277.52

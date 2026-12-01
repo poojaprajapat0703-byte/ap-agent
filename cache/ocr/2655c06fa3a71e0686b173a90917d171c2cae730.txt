@@ -1,0 +1,15 @@
+Tax Invoice(Original forRecipient)
+TaxInvoiceNo.:TI-45179 Dated:13-Aug-2025
+Supplier:VemaPowerSystemsLtd
+SupplierGSTIN:08SNZCV7201C1ZU
+34/131,MallMarg.Bharatpur
+AgainstPO:PO-25-0029
+Buyer:Shama Distributors
+BuyerGSTIN:08AAFCS4521K1Z8
+SI Particulars HSN/SAC Rate Qty Amount
+1 ExtensionBoard4Socket 8536 417.39 115 47,999.85
+2 PowerBank10000mAh 8507 1,009.86 105 1,06,035.30
+TaxableValue Rs.1,54,035.15
+CGST(14%) Rs.21,564.92
+SGST(14%) Rs.21,564.92
+Total Payable Rs.1,97,164.99

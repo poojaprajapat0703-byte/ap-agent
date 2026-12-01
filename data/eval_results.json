@@ -1,0 +1,251 @@
+{
+  "configs": [
+    {
+      "name": "Regex only",
+      "use_llm": false,
+      "use_learned": false,
+      "n": 60,
+      "field_accuracy": {
+        "invoice_no": 98.3,
+        "invoice_date": 98.3,
+        "vendor_name": 95.0,
+        "vendor_gstin": 100.0,
+        "po_number": 100.0,
+        "line_items": 86.7,
+        "subtotal": 96.7,
+        "tax_type": 96.7,
+        "gst_rate": 91.7,
+        "tax_amount": 91.7,
+        "total": 100.0
+      },
+      "overall_field_accuracy": 95.9,
+      "record_accuracy": 81.7,
+      "record_accuracy_digital": 100.0,
+      "record_accuracy_scanned": 26.7,
+      "pct_needing_llm": 0.0,
+      "llm_invoices": 0,
+      "llm_api_calls": 0,
+      "llm_cache_hits": 0,
+      "llm_errors": [],
+      "status_accuracy": 85.0,
+      "planted_total": 25,
+      "planted_flagged": 25,
+      "planted_correct_status": 24,
+      "flagged_only_because_extraction_failed": 2,
+      "clean_total": 35,
+      "false_flags": 8,
+      "false_flag_rate": 22.9,
+      "cost_usd": 0,
+      "paid_equiv_usd": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "missed": [],
+      "false_flag_list": [
+        {
+          "invoice": "INV-0011",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: missing invoice_date; sum of lines != subtotal; subtotal + tax != total"
+        },
+        {
+          "invoice": "INV-0013",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0017",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: missing subtotal"
+        },
+        {
+          "invoice": "INV-0018",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0021",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal; subtotal + tax != total"
+        },
+        {
+          "invoice": "INV-0024",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: missing tax_type; missing gst_rate; missing tax_amount"
+        },
+        {
+          "invoice": "INV-0033",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: sum of lines != subtotal"
+        },
+        {
+          "invoice": "INV-0051",
+          "why": "Needs review: [Extraction] Could not fully validate extraction: missing tax_type; missing gst_rate; missing tax_amount"
+        }
+      ],
+      "cost_per_invoice_usd": 0.0,
+      "paid_equiv_per_invoice_usd": 0.0
+    },
+    {
+      "name": "Regex + LLM",
+      "use_llm": true,
+      "use_learned": false,
+      "n": 60,
+      "field_accuracy": {
+        "invoice_no": 98.3,
+        "invoice_date": 100.0,
+        "vendor_name": 95.0,
+        "vendor_gstin": 100.0,
+        "po_number": 100.0,
+        "line_items": 96.7,
+        "subtotal": 100.0,
+        "tax_type": 100.0,
+        "gst_rate": 100.0,
+        "tax_amount": 100.0,
+        "total": 100.0
+      },
+      "overall_field_accuracy": 99.1,
+      "record_accuracy": 90.0,
+      "record_accuracy_digital": 100.0,
+      "record_accuracy_scanned": 60.0,
+      "pct_needing_llm": 16.7,
+      "llm_invoices": 10,
+      "llm_api_calls": 0,
+      "llm_cache_hits": 10,
+      "llm_errors": [],
+      "status_accuracy": 95.0,
+      "planted_total": 25,
+      "planted_flagged": 24,
+      "planted_correct_status": 23,
+      "flagged_only_because_extraction_failed": 0,
+      "clean_total": 35,
+      "false_flags": 1,
+      "false_flag_rate": 2.9,
+      "cost_usd": 0.0,
+      "paid_equiv_usd": 0.02583,
+      "tokens_in": 5181,
+      "tokens_out": 9710,
+      "missed": [
+        {
+          "invoice": "INV-0009",
+          "issue": "typo",
+          "detail": "Vendor name printed as 'Gutpa Agro Foods Pvt td' (master: 'Gupta Agro Foods Pvt Ltd')"
+        }
+      ],
+      "false_flag_list": [
+        {
+          "invoice": "INV-0018",
+          "why": "Needs review: [Quantity] 'Toor Dal' has no goods receipt line; 'Tea Leaves' has no goods receipt line; 'Sugar' has no goods receipt line; 'Basmati Rice' has no goods receipt line"
+        }
+      ],
+      "cost_per_invoice_usd": 0.0,
+      "paid_equiv_per_invoice_usd": 0.000431
+    },
+    {
+      "name": "Regex + LLM + learned rules",
+      "use_llm": true,
+      "use_learned": true,
+      "n": 60,
+      "field_accuracy": {
+        "invoice_no": 98.3,
+        "invoice_date": 100.0,
+        "vendor_name": 95.0,
+        "vendor_gstin": 100.0,
+        "po_number": 100.0,
+        "line_items": 96.7,
+        "subtotal": 100.0,
+        "tax_type": 100.0,
+        "gst_rate": 100.0,
+        "tax_amount": 100.0,
+        "total": 100.0
+      },
+      "overall_field_accuracy": 99.1,
+      "record_accuracy": 90.0,
+      "record_accuracy_digital": 100.0,
+      "record_accuracy_scanned": 60.0,
+      "pct_needing_llm": 16.7,
+      "llm_invoices": 10,
+      "llm_api_calls": 0,
+      "llm_cache_hits": 10,
+      "llm_errors": [],
+      "status_accuracy": 95.0,
+      "planted_total": 25,
+      "planted_flagged": 24,
+      "planted_correct_status": 23,
+      "flagged_only_because_extraction_failed": 0,
+      "clean_total": 35,
+      "false_flags": 1,
+      "false_flag_rate": 2.9,
+      "cost_usd": 0.0,
+      "paid_equiv_usd": 0.02583,
+      "tokens_in": 5181,
+      "tokens_out": 9710,
+      "missed": [
+        {
+          "invoice": "INV-0009",
+          "issue": "typo",
+          "detail": "Vendor name printed as 'Gutpa Agro Foods Pvt td' (master: 'Gupta Agro Foods Pvt Ltd')"
+        }
+      ],
+      "false_flag_list": [
+        {
+          "invoice": "INV-0018",
+          "why": "Needs review: [Quantity] 'Toor Dal' has no goods receipt line; 'Tea Leaves' has no goods receipt line; 'Sugar' has no goods receipt line; 'Basmati Rice' has no goods receipt line"
+        }
+      ],
+      "cost_per_invoice_usd": 0.0,
+      "paid_equiv_per_invoice_usd": 0.000431,
+      "regression_cases": 0,
+      "regression_passing": 0
+    }
+  ],
+  "headline": {
+    "name": "Regex + LLM + learned rules",
+    "use_llm": true,
+    "use_learned": true,
+    "n": 60,
+    "field_accuracy": {
+      "invoice_no": 98.3,
+      "invoice_date": 100.0,
+      "vendor_name": 95.0,
+      "vendor_gstin": 100.0,
+      "po_number": 100.0,
+      "line_items": 96.7,
+      "subtotal": 100.0,
+      "tax_type": 100.0,
+      "gst_rate": 100.0,
+      "tax_amount": 100.0,
+      "total": 100.0
+    },
+    "overall_field_accuracy": 99.1,
+    "record_accuracy": 90.0,
+    "record_accuracy_digital": 100.0,
+    "record_accuracy_scanned": 60.0,
+    "pct_needing_llm": 16.7,
+    "llm_invoices": 10,
+    "llm_api_calls": 0,
+    "llm_cache_hits": 10,
+    "llm_errors": [],
+    "status_accuracy": 95.0,
+    "planted_total": 25,
+    "planted_flagged": 24,
+    "planted_correct_status": 23,
+    "flagged_only_because_extraction_failed": 0,
+    "clean_total": 35,
+    "false_flags": 1,
+    "false_flag_rate": 2.9,
+    "cost_usd": 0.0,
+    "paid_equiv_usd": 0.02583,
+    "tokens_in": 5181,
+    "tokens_out": 9710,
+    "missed": [
+      {
+        "invoice": "INV-0009",
+        "issue": "typo",
+        "detail": "Vendor name printed as 'Gutpa Agro Foods Pvt td' (master: 'Gupta Agro Foods Pvt Ltd')"
+      }
+    ],
+    "false_flag_list": [
+      {
+        "invoice": "INV-0018",
+        "why": "Needs review: [Quantity] 'Toor Dal' has no goods receipt line; 'Tea Leaves' has no goods receipt line; 'Sugar' has no goods receipt line; 'Basmati Rice' has no goods receipt line"
+      }
+    ],
+    "cost_per_invoice_usd": 0.0,
+    "paid_equiv_per_invoice_usd": 0.000431,
+    "regression_cases": 0,
+    "regression_passing": 0
+  },
+  "llm_available": true
+}

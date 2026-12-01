@@ -1,0 +1,16 @@
+Tax Invoice (Original for Recipient)
+Tax Invoice No.:TI-38760 Dated:27-Jul-2025
+Supplier:VemaPowerSystemsLtd
+SupplierGSTIN:08SNZCV7201C1ZU
+34/131,MallMarg.Bharatpur
+AgainstPO:PO-25-0022
+Buyer:Shamma Distributors
+BuyerGSTIN:08AAFCS4521K1Z8
+IS Particulars HSN/SAC Rate Qty Amount
+1 Exension Board4Socket 8536 361.09 80 28,887.20
+2 Phone Charger 20W 8504 294.79 75 22,109.25
+3 PowerBank10000mAh 8507 1,041.38 80 83,310.40
+TaxableValue Rs.1,34,306.85
+CGST(9%) Rs.12.087.62
+SGST(9%) Rs.12.087.62
+Total Payable Rs.1,58,482.09
