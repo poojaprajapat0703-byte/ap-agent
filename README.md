@@ -3,7 +3,7 @@
 **Invoice extraction, 3-way matching and a ground-truth eval harness for accounts payable.**
 Built for a fictional client, *Sharma Distributors*, on fully synthetic data.
 
-[**Live demo**]
+[**Live demo**]: https://poojaprajapat0703-byte-ap-agent-streamlit-app-besa9q.streamlit.app/
 
 ## The problem
 
